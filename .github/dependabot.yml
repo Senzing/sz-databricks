@@ -1,0 +1,19 @@
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    assignees:
+      - "kernelsam"
+    cooldown:
+      default-days: 21
+      # senzing-factory is excluded on purpose: 21 days is right for code we
+      # do not own and wrong for a first-party fix, which used to reach every
+      # consumer immediately through the floating tag.
+      exclude:
+        - "senzing-factory/*"
+    directory: "/"
+    groups:
+      senzing-factory:
+        patterns:
+          - "senzing-factory/*"
+    schedule:
+      interval: "daily"

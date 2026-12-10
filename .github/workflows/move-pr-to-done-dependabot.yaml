@@ -14,6 +14,6 @@ jobs:
     secrets:
       APP_CLIENT_ID: ${{ secrets.SENZING_GITHUB_PROJECT_APP_CLIENT_ID }}
       APP_PRIVATE_KEY: ${{ secrets.SENZING_GITHUB_PROJECT_APP_PRIVATE_KEY }}
-    uses: senzing-factory/build-resources/.github/workflows/move-pr-to-done-dependabot.yaml@70dab644cea895c2091e059b2e904ba9866e11d6 # 4.5.1
+    uses: senzing-factory/build-resources/.github/workflows/move-pr-to-done-dependabot.yaml@1bf1c99dc2e93bf3d6491643b42d13bd53ed14c4 # 4.12.0
     with:
       project: ${{ vars.SENZING_GITHUB_ORGANIZATION_PROJECT }}

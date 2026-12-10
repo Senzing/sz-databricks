@@ -17,7 +17,7 @@ jobs:
       APP_PRIVATE_KEY: ${{ secrets.SENZING_GITHUB_PROJECT_APP_PRIVATE_KEY }}
       SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
       SLACK_CHANNEL: ${{ secrets.SLACK_CHANNEL }}
-    uses: senzing-factory/build-resources/.github/workflows/add-to-project.yaml@70dab644cea895c2091e059b2e904ba9866e11d6 # 4.5.1
+    uses: senzing-factory/build-resources/.github/workflows/add-to-project.yaml@1bf1c99dc2e93bf3d6491643b42d13bd53ed14c4 # 4.12.0
     with:
       project-number: ${{ vars.SENZING_GITHUB_ORGANIZATION_PROJECT }}
       org: ${{ vars.SENZING_GITHUB_ACCOUNT_NAME }}
