@@ -232,7 +232,7 @@ jobs:
     steps:
       - name: Notify Slack on failure
         if: ${{ env.SLACK_CONFIGURED == 'true' }}
-        uses: senzing-factory/build-resources/slack-failure-notification@70dab644cea895c2091e059b2e904ba9866e11d6 # 4.5.1
+        uses: senzing-factory/build-resources/slack-failure-notification@1bf1c99dc2e93bf3d6491643b42d13bd53ed14c4 # 4.12.0
         with:
           job-status: failure
           slack-channel: ${{ secrets.SLACK_CHANNEL }}
