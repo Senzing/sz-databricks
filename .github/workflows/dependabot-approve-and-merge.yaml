@@ -13,7 +13,7 @@ jobs:
       pull-requests: write
     secrets:
       CODEOWNER_PR_RW_TOKEN: ${{ secrets.SENZING_GITHUB_CODEOWNER_PR_RW_TOKEN }}
-    uses: senzing-factory/build-resources/.github/workflows/dependabot-approve-and-merge.yaml@1bf1c99dc2e93bf3d6491643b42d13bd53ed14c4 # 4.12.0
+    uses: senzing-factory/build-resources/.github/workflows/dependabot-approve-and-merge.yaml@0c17b78b4665293e07854db67ffa43da11f4da08 # 4.13.0
     with:
       update-type: "minor"
 
@@ -23,6 +23,6 @@ jobs:
       pull-requests: write
     secrets:
       CODEOWNER_PR_RW_TOKEN: ${{ secrets.SENZING_GITHUB_CODEOWNER_PR_RW_TOKEN }}
-    uses: senzing-factory/build-resources/.github/workflows/dependabot-approve-and-merge.yaml@1bf1c99dc2e93bf3d6491643b42d13bd53ed14c4 # 4.12.0
+    uses: senzing-factory/build-resources/.github/workflows/dependabot-approve-and-merge.yaml@0c17b78b4665293e07854db67ffa43da11f4da08 # 4.13.0
     with:
       update-type: "patch"
